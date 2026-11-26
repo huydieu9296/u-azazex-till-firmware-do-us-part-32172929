@@ -1,0 +1,1 @@
+{"description":"A single wedding vow a robot says at its own wedding: one sentence, under 200 characters, funny and heartfelt, in a machine's own voice.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"u-azazex-till-firmware-do-us-part-32172929","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
